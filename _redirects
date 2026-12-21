@@ -1,0 +1,7 @@
+# https://larisel-castillo.pages.dev/deploy.sh respondia 200 como
+# application/x-sh el 2026-12-20. Es una herramienta privada de la clienta:
+# nada de la carpeta de trabajo deberia servirse.
+/*.sh / 302
+/*.md / 302
+/*.toml / 302
+/*.py / 302
